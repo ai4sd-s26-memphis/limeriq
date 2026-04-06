@@ -6,7 +6,8 @@ A [limerick (poem)](https://en.wikipedia.org/wiki/Limerick_(poetry)) authoring a
 
 ### Prerequisites
 
-- **RVM** is assumed (see [Rails Demos-n-Deets](https://rails-demos-n-deets-2023.herokuapp.com/demos/development-environment) for setup instructions).
+- **Mise** is assumed (see [Rails Demos-n-Deets](https://rails-demos-n-deets-2023.herokuapp.com/demos/development-environment) for setup instructions).
+  - Used to install and manage Ruby versions and NodeJS versions.
 - **Ruby version 3.1.2** is required.
   - `rvm install 3.1.2` - Install Ruby 3.1.2 using RVM.
 - **Bundler** is required (see [Rails Demos-n-Deets](https://rails-demos-n-deets-2023.herokuapp.com/demos/development-environment) for setup instructions).
